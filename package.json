@@ -1,6 +1,6 @@
 {
   "name": "@librechat/agents",
-  "version": "2.4.80",
+  "version": "2.4.80-openrouter.1",
   "main": "./dist/cjs/main.cjs",
   "module": "./dist/esm/main.mjs",
   "types": "./dist/types/index.d.ts",
@@ -12,8 +12,8 @@
     }
   },
   "type": "module",
-  "description": "",
-  "author": "Danny Avila",
+  "description": "Fork of @librechat/agents with enhanced OpenRouter support for auto-router model detection and Zero Data Retention (ZDR)",
+  "author": "Danny Avila (original), LibreChat-OpenRouter contributors",
   "license": "MIT",
   "licenses": [
     {
